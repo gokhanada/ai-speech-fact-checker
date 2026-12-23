@@ -53,4 +53,3 @@ Python tabanlı, yapay zekâ destekli bir masaüstü uygulamasıdır. YouTube vi
 
 Whisper, ses verisini metne dönüştürür. Uygulama metindeki ifadeleri ayırır ve GPT-4o ile değerlendirerek sonuçları *Doğru*, *Hatalı* veya *Emin değilim* şeklinde sunar.
 
-> **Not:** Analizler yapay zekâ modelinin değerlendirmelerine dayanır; bağımsız kaynak doğrulaması veya kesin bir doğruluk garantisi sunmaz. Analiz edilen metinler OpenAI API'sine gönderilir. API anahtarları ve kişisel analiz kayıtları GitHub deposuna eklenmemelidir.
